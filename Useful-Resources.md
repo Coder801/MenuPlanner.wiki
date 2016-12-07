@@ -2,6 +2,8 @@
 
 [React Patterns](http://reactpatterns.com/)
 
+[Redux](http://redux.js.org/docs)
+
 [MongoDB Docs](https://docs.mongodb.com/master/)
 
 [Mongoose](http://mongoosejs.com/docs/guide.html)
